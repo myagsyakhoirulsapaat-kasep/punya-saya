@@ -1,0 +1,7 @@
+#boot {
+	display: none;
+}
+
+html.loading {
+	overflow: auto;
+}
