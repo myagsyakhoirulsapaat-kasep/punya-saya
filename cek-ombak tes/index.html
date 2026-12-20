@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="id" class="loading">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Yagsya — Portfolio</title>
+		<meta
+			name="description"
+			content="Portfolio Muhammad Yagsya Khoirul Sapaat, pelajar Rekayasa Perangkat Lunak SMK Wikrama Bogor: web development, desain, dan teknologi."
+		/>
+		<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet" />
+		<meta name="theme-color" content="#f3efe4" />
+		<noscript><link rel="stylesheet" href="assets/css/no-js.css" /></noscript>
+		<link rel="stylesheet" href="assets/css/style.css" />
+	</head>
+	<body>
+		<div id="boot" role="status" aria-live="polite" aria-label="Memuat website">
+			<div class="sun2" aria-hidden="true"></div>
+			<div class="in">
+				<span class="pill">Cek ombak · Yagsya Kasep</span>
+				<div class="row">
+					<div id="bpc">0%</div>
+					<p class="tag" id="bst">Cek ombak…</p>
+				</div>
+				<div class="trk">
+					<svg id="bsv" viewBox="0 0 560 100" preserveAspectRatio="none" aria-hidden="true">
+						<path class="w0" id="bw0" />
+						<path class="w2" id="bw2" />
+						<path class="w1" id="bw1" pathLength="100" stroke-dashoffset="100" /></svg
+					><span id="bsf" aria-hidden="true">🏄</span>
+				</div>
+				<button id="bootPlay" type="button" hidden>Putar Kuning untuk melanjutkan</button>
+			</div>
+		</div>
+		<header>
+			<div class="bar">
+				<a class="logo" href="#home">M.Yagsya Khoirul Sapaat</a>
+				<nav id="nav">
+					<a href="#home">Home</a>
+					<a href="#about">Tentang</a>
+					<a href="#project">Karya</a>
+					<a href="#certificates">Sertifikat</a>
+					<a href="#feedback">Feedback</a>
+					<a href="#contact">Kontak</a>
+				</nav>
+				<span><button class="ic burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button></span>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero page" id="home">
+				<div class="sun" aria-hidden="true"></div>
+				<div class="wrap">
+					<div>
+						<span class="pill">Portfolio · Bogor, Jawa Barat</span>
+						<h1>Yagsya<br /><span class="grad">kasep.</span></h1>
+						<p class="lead">
+							Pelajar Pengembangan Perangkat Lunak dan Gim di SMK Wikrama Bogor yang membangun website, belajar desain, dan terus
+							mencoba hal baru lewat kode.
+						</p>
+						<a class="btn" href="#project">Lihat karya saya →</a>
+					</div>
+					<div class="me-frame">
+						<img class="me" src="assets/images/deden.jpg" alt="Foto Yagsya" />
+					</div>
+				</div>
+				<svg class="waves" viewBox="0 0 1400 90" preserveAspectRatio="none" aria-hidden="true">
+					<defs>
+						<pattern id="homeWavePattern" width="400" height="90" patternUnits="userSpaceOnUse">
+							<path d="M0 45 C50 5 150 5 200 45 S350 85 400 45" fill="none" stroke="currentColor" stroke-width="2" />
+							<animateTransform
+								class="wave-motion"
+								attributeName="patternTransform"
+								type="translate"
+								from="0 0"
+								to="-400 0"
+								dur="36s"
+								repeatCount="indefinite"
+								begin="indefinite"
+							/>
+						</pattern>
+					</defs>
+					<rect width="100%" height="100%" />
+				</svg>
+			</section>
+
+			<div class="page" id="about">
+				<section>
+					<div class="wrap about">
+						<img class="rv" src="assets/images/yagsya.png" alt="Yagsya" loading="lazy" />
+						<div class="rv">
+							<span class="pill">Tentang saya</span>
+							<h2>Kenalan dulu, <span class="grad">yah.</span></h2>
+							<p>
+								Saya Muhammad Yagsya Khoirul Sapaat, siswa Pengembangan Perangkat Lunak dan Gim di SMK Wikrama Bogor, Rombel PPLG X-3.
+								Sekolah ini mendorong saya terus berkembang di web development dan pemrograman.
+							</p>
+							<p>
+								Di luar layar, saya suka trekking ke pegunungan, Menikmati alam, menghirup udara segar, dan mendengarkan musik
+								untuk mendapat perspektif baru.
+							</p>
+							<p>
+								Saya berasal dari Bogor, kota hujan yang punya kawasan unik bernama Kampung Brazil. Cita-cita saya:
+								berkarier di dunia teknologi, berkeliling dunia, dan membanggakan keluarga lewat karya nyata.
+							</p>
+						</div>
+					</div>
+				</section>
+
+				<div class="stats">
+					<div class="wrap" id="stats">
+						<div><b data-n="4">0</b><span class="tag">Proyek web</span></div>
+						<div><b data-n="8">0</b><span class="tag">Sertifikat</span></div>
+						<div><b data-n="3">0</b><span class="tag">Lagu di player</span></div>
+						<div><b>HTML·CSS·JS</b><span class="tag">Tumpukan utama</span></div>
+					</div>
+				</div>
+			</div>
+			<section id="project" class="page">
+				<div class="wrap">
+					<div class="head rv">
+						<div>
+							<span class="pill">Karya</span>
+							<h2>Proyek <span class="grad">terpilih.</span></h2>
+							<p class="msg" id="pcount" aria-live="polite">3 proyek</p>
+						</div>
+						<div class="filters" role="group" aria-label="Filter proyek">
+							<button class="on" data-f="all">Semua</button><button data-f="js">HTML · CSS · JS</button
+							><button data-f="css">HTML · CSS</button>
+						</div>
+					</div>
+					<div class="projects">
+						<a
+							class="proj rv"
+							data-c="js"
+							href="https://myagsyakhoirulsapaat-kasep.github.io/webkiro/"
+							target="_blank"
+							rel="noopener"
+							aria-label="Buka proyek Jadwal dan waktu"
+							><div class="pimg">
+								<img src="assets/images/project-jadwal.png" alt="Tampilan proyek Jadwal dan waktu" loading="lazy" /><em>01</em>
+							</div>
+							<div class="pbody">
+								<div>
+									<h3>Jadwal dan waktu</h3>
+									<p class="tag">Website · HTML · CSS · JS</p>
+								</div>
+								<span class="go" aria-hidden="true">→</span>
+							</div></a
+						>
+						<a
+							class="proj rv"
+							data-c="css"
+							href="https://webinkuiri.vercel.app"
+							target="_blank"
+							rel="noopener"
+							aria-label="Buka proyek Web Inkuiri"
+							><div class="pimg">
+								<img src="assets/images/project-inkuiri.png" alt="Tampilan proyek Web Inkuiri" loading="lazy" /><em>02</em>
+							</div>
+							<div class="pbody">
+								<div>
+									<h3>Web Inkuiri</h3>
+									<p class="tag">Website · HTML · CSS</p>
+								</div>
+								<span class="go" aria-hidden="true">→</span>
+							</div>
+						</a>
+						<a
+							class="proj rv"
+							data-c="css"
+							href="https://informasi-penting.vercel.app/"
+							target="_blank"
+							rel="noopener"
+							aria-label="Buka proyek Informasi"
+							><div class="pimg">
+								<img src="assets/images/project-informassi.png" alt="Tampilan proyek Informasi" loading="lazy" /><em>03</em>
+							</div>
+							<div class="pbody">
+								<div>
+									<h3>Informasi</h3>
+									<p class="tag">Website · HTML · CSS</p>
+								</div>
+								<span class="go" aria-hidden="true">→</span>
+							</div>
+						</a>
+						<a
+							class="proj rv"
+							data-c="js"
+							href="https://labmayabiodiesel.vercel.app/"
+							target="_blank"
+							rel="noopener"
+							aria-label="Buka proyek Informasi"
+							><div class="pimg">
+								<img src="assets/images/project-labmaya.png" alt="Tampilan proyek Informasi" loading="lazy" /><em>04</em>
+							</div>
+							<div class="pbody">
+								<div>
+									<h3>Informasi</h3>
+									<p class="tag">Website · HTML · CSS · JS</p>
+								</div>
+								<span class="go" aria-hidden="true">→</span>
+							</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section id="certificates" class="page">
+				<div class="wrap">
+					<div class="rv">
+						<span class="pill">Pencapaian</span>
+						<h2>Sertifikat.</h2>
+					</div>
+					<div class="certs spaced-top">
+						<button class="cert rv" data-img="assets/images/sertifikat-codeorg.jpg">
+							<img src="assets/images/sertifikat-codeorg.jpg" alt="" loading="lazy" />Sertifikat Code.org
+						</button>
+						<button class="cert rv" data-img="assets/images/sertifikat-revou.png">
+							<img src="assets/images/sertifikat-revou.png" alt="" loading="lazy" />Codingcamp (Revou)
+						</button>
+						<button class="cert rv" data-img="assets/images/sertifikat-haki.png">
+							<img src="assets/images/sertifikat-haki.png" alt="" loading="lazy" />Comdigi (Haki)
+						</button>
+						<button class="cert rv" data-img="assets/images/sertifikat-cloud.png">
+							<img src="assets/images/sertifikat-cloud.png" alt="" loading="lazy" />Comdigi (Cloud)
+						</button>
+						<button class="cert rv" data-img="assets/images/sertifikat-kolaborasi.png">
+							<img src="assets/images/sertifikat-kolaborasi.png" alt="" loading="lazy" />Comdigi (Kolaborasi)
+						</button>
+						<button class="cert rv" data-img="assets/images/AI.jpg">
+							<img src="assets/images/AI.jpg" alt="" loading="lazy" />Code.org (AI)
+						</button>
+						<button class="cert rv" data-img="assets/images/serti-minicraft.jpg">
+							<img src="assets/images/serti-minicraft.jpg" alt="" loading="lazy" />Code.org (Minicraft)
+						</button>
+						<button class="cert rv" data-img="assets/images/serti-musiclab.jpg">
+							<img src="assets/images/serti-musiclab.jpg" alt="" loading="lazy" />Code.org (MusicLab)
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<section id="feedback" class="page">
+				<div class="wrap fb">
+					<div class="rv">
+						<span class="pill">Suara kamu</span>
+						<h2>Kritik <span class="grad">&amp; saran.</span></h2>
+						<form id="ff">
+							<input name="name" placeholder="Nama" required maxlength="40" />
+							<textarea
+								name="message"
+								rows="4"
+								placeholder="Tulis kritik atau saran untuk website ini"
+								required
+								maxlength="400"
+							></textarea>
+							<div class="stars" id="stars" role="radiogroup" aria-label="Rating"></div>
+							<button class="btn" type="submit">Kirim →</button>
+							<p class="msg" id="fmsg" role="status"></p>
+						</form>
+						<button class="admin" id="adm">Login admin</button>
+					</div>
+					<div class="list rv" id="list" aria-live="polite"><p class="msg">Memuat…</p></div>
+				</div>
+			</section>
+
+			<section class="cta page" id="contact">
+				<div class="wrap rv">
+					<span class="pill">Ayo ngobrol</span>
+					<h2>Punya ide?<br /><span class="grad">Hubungi saya.</span></h2>
+					<div class="links">
+						<a class="btn" href="https://wa.me/6285715217287" target="_blank" rel="noopener">WhatsApp</a>
+						<a class="btn ghost" href="https://www.instagram.com/y4gsyy4_/" target="_blank" rel="noopener">Instagram</a>
+						<a class="btn ghost" href="https://www.tiktok.com/@yagsyaaee" target="_blank" rel="noopener">TikTok</a>
+						<a class="btn ghost" href="https://www.linkedin.com/in/m-yagsya-khoirul-sapaat-b5057a457/" target="_blank" rel="noopener">LinkedIn</a>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer>© <span id="yr"></span> Yagsya Kasep. All rights reserved.</footer>
+
+		<div id="tide" aria-hidden="true">
+			<div class="tl">
+				<svg viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true">
+					<path
+						fill="currentColor"
+						d="M0 70Q100 0 200 70T400 70T600 70T800 70T1000 70T1200 70T1400 70T1600 70V120H0Z"
+					/></svg
+				><i></i>
+			</div>
+			<div class="tl">
+				<svg viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true">
+					<path
+						fill="currentColor"
+						d="M0 70Q100 0 200 70T400 70T600 70T800 70T1000 70T1200 70T1400 70T1600 70V120H0Z"
+					/></svg
+				><i></i>
+			</div>
+			<div class="tl">
+				<svg viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true">
+					<path
+						fill="currentColor"
+						d="M0 70Q100 0 200 70T400 70T600 70T800 70T1000 70T1200 70T1400 70T1600 70V120H0Z"
+					/></svg
+				><i></i>
+			</div>
+			<div id="tlab"><small class="tag">Menuju</small><b id="tlt"></b></div>
+		</div>
+
+		<div class="player">
+			<div class="panel" id="panel">
+				<small class="tag">Sedang diputar</small><b id="tt"></b><small id="ta"></small>
+				<div class="ctl">
+					<button class="ic" id="pv" aria-label="Sebelumnya">⏮</button
+					><button class="ic" id="pp" aria-label="Putar">▶</button
+					><button class="ic" id="nx" aria-label="Berikutnya">⏭</button>
+				</div>
+			</div>
+			<button class="ic" id="mt" aria-label="Music player" aria-expanded="false">♪</button
+			><audio id="au" preload="auto" autoplay src="assets/audio/lagu1.mp3"></audio>
+		</div>
+
+		<dialog id="lb" aria-label="Sertifikat">
+			<img id="lbi" alt="Sertifikat" />
+			<form class="dialog-actions" method="dialog">
+				<button class="btn ghost">Tutup</button>
+			</form>
+		</dialog>
+		<dialog id="ad">
+			<form id="af">
+				<b>Login admin</b><input name="email" type="email" placeholder="Email" required /><input
+					name="password"
+					type="password"
+					placeholder="Password"
+					required
+				/><button class="btn">Masuk</button>
+				<p class="msg" id="amsg"></p>
+			</form>
+		</dialog>
+
+		<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+		<script src="assets/js/script.js"></script>
+	</body>
+</html>
